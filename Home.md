@@ -1,10 +1,12 @@
 # Welcome to the Elephant wiki!
 
-Elephant is a note-taking application written in Java, thus being multi-platform.
+**Elephant** is a note-taking application written in Java, thus being multi-platform.
 
 Some of the features include:
-- Store your notes on your drives. No accounts or clouds needed. For syncing use git, rsync, syncthing ...
-- Notes are stored in plain files and folders. No databases and no migration.
+- Store your notes on your drives. No accounts or clouds needed. No vendor lock-in, no security risks coming from storing your data online.
+- For syncing use your favorite program (git, rsync, syncthing ...)
+- Notes are stored in plain files and folders. No databases and no migration problems.
+- Plain files and folders structure allows you to store your notes on encrypted medium (partition, disk, folder). You decide what kind of encryption you want to use and you own the "keys".
 - Cross-platform for Mac, Windows, Linux and *BSD.
 - Built for longevity with a classic interface. New versions will never offer weird functionality.
 - Premium is free, no ads of any kind.
@@ -15,6 +17,6 @@ Some of the features include:
 Elephant is a young project so please excuse some bugs and missing features.
 
 More links:
-- [Manual](manual)
-- Issues (bugs and feature requests)
-- Changelog
+- [Manual](Manual)
+- [Issues (bugs and feature requests)](https://github.com/jusu/Elephant/issues)
+- [Changelog](Changelog)
