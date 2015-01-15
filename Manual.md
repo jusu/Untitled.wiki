@@ -1,6 +1,7 @@
 # Manual for Elephant
 
-- [Introduction](#Introduction)
+## TOC
+- [Introduction](#introduction)
 - Quick-start Guide
 - Creating notebooks
 - Taking notes
