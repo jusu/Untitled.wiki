@@ -14,7 +14,7 @@ Some of the features include:
 - Open source, GitHub'd, collaboration, openness.
 - You and only you own your notes!
 
-Elephant is a young project so please excuse some bugs and missing features.
+Elephant is a young project so some features are a work-in-progress.
 
 More links:
 - [Manual](Manual)
