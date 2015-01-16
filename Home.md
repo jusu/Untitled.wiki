@@ -18,5 +18,5 @@ Elephant is a young project so some features are a work-in-progress.
 
 More links:
 - [Manual](Manual)
-- [Issues (bugs and feature requests)](https://github.com/jusu/Elephant/issues)
+- [Issues](https://github.com/jusu/Elephant/issues)
 - [Changelog](Changelog)
