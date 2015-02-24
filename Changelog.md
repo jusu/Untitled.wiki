@@ -1,5 +1,9 @@
 # Changelog for Elephant
 
+## Release 16:
+- Moving attachments around the note (just drag the image/attachment to new position)
+- Double-click opens image attachments with default app
+
 ## Release 15:
 - Multiple note selection with moving, tagging, trashing
 - Snappier note loading with large image attachments or pdfs
