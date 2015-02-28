@@ -1,6 +1,9 @@
 # Changelog for Elephant
 
 ## Release 16:
+- Snippet View (change from View menu)
+
+## Release 16:
 - Moving attachments around the note (just drag the image/attachment to new position)
 - Double-click opens image attachments with default app
 
