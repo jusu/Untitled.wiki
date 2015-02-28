@@ -1,6 +1,6 @@
 # Changelog for Elephant
 
-## Release 16:
+## Release 17:
 - Snippet View (change from View menu)
 
 ## Release 16:
