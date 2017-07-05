@@ -21,7 +21,7 @@ More links:
 - [Issues](https://github.com/jusu/Elephant/issues)
 - [Changelog](Changelog)
 
-Download links for Release 17 (~ 10 MB):
+Download links for latest version:
 - [Mac](http://elephant.mine.nu/mac)
 - [Windows](http://elephant.mine.nu/win)
 - [Linux](http://elephant.mine.nu/jar)
